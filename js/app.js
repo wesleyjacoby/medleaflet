@@ -14,7 +14,9 @@ function el(tag, props = {}, ...children) {
   node.append(...children.filter(Boolean));
   return node;
 }
-const external = (props, ...c) => el('a', { target: '_blank', rel: 'noopener', ...props }, ...c);
+// Leaflet links open in a new tab, by way of a waiting screen.
+const external = ({ href, ...props }, ...c) =>
+  el('a', { target: '_blank', rel: 'noopener', href: `opening.html#${encodeURIComponent(href)}`, ...props }, ...c);
 const NOT_FOUND = 'No leaflet found here. This app does not list every medicine, and neither does the SAHPRA leaflet repository, so this says nothing about the medicine. Check the paper leaflet in the box, or ask a pharmacist.';
 
 // Short names for the six standard sections, so tiles stay readable. Page numbers come from the data.
@@ -68,7 +70,6 @@ function showMedicine(id) {
         sectionName(h.title), el('span', { className: 'page' }, 'page', el('b', {}, String(h.page))))))) : null,
     headings.length ? el('p', { className: 'note' }, 'If the PDF opens at page 1, scroll to the page number shown.') : null,
     external({ className: 'btn', href: m.pdf }, 'Open the whole leaflet (PDF)'),
-    el('p', { className: 'note' }, 'SAHPRA’s server can be slow. If the screen stays white, wait up to 30 seconds before going back.'),
     el('p', { className: 'note' }, `Leaflet approved: ${m.approved ?? 'date not recorded'}`),
   ].filter(Boolean));
   window.scrollTo(0, 0);
@@ -91,7 +92,7 @@ try {
   ]);
   listMissing = !listed;
   // A checked entry replaces the imported one for the same file.
-  const own = new Set(checked.medicines.map((m) => m.pdf));
+  const own = new Set(checked.medicines.flatMap((m) => [m.pdf, ...(m.replaces ?? [])]));
   const holders = new Map((listed?.medicines ?? []).map((m) => [m.pdf, m.holder]));
   data = { medicines: [...checked.medicines.map((m) => ({ holder: holders.get(m.pdf), ...m })), ...(listed?.medicines ?? []).filter((m) => !own.has(m.pdf))
     .map((m) => ({ ...m, listed: true, checked: false, headings: [] }))] };

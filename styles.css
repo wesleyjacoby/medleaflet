@@ -64,3 +64,9 @@ summary { padding:.5rem 0; cursor:pointer; color:var(--accent); }
   .tiles li:nth-child(6) { animation-delay:200ms; }
   @keyframes rise { from { translate:0 .6rem; opacity:.3; } }
 }
+
+.opening { text-align:center; padding-top:30vh; }
+.opening p { margin-top:1rem; }
+.spinner { width:3.5rem; height:3.5rem; margin:0 auto; border-radius:50%; border:.4rem solid var(--sky); border-top-color:var(--accent); animation:spin 1s linear infinite; }
+@keyframes spin { to { rotate:1turn; } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation-duration:4s; } }

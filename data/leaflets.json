@@ -1079,6 +1079,182 @@
       "sha256": "38d8a98439ee49b7a915c0c48f8763dcf8e02cfde77d44c3d98975b7eb1b4762",
       "checked": false,
       "headings": []
+    },
+    {
+      "id": "calpol-berryblaze-paediatric-suspension-120-mg-5-ml-suspension",
+      "brand": "Calpol Berryblaze Paediatric Suspension",
+      "ingredients": [
+        "paracetamol"
+      ],
+      "strength": "120 mg/5 ml",
+      "form": "Suspension",
+      "approved": "3 June 2025",
+      "pdf": "https://medsinfoportal.sahpra.org.za/pil/47f799b2038abfc91b9c4d7c4a0b73ad.pdf",
+      "sha256": "f115023224c0c68e7b2c26bec4405e4fafafd4f2960a984019d7da70f97d2765",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What Calpol Berryblaze Paediatric Suspension is and what is it used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you use Calpol Berryblaze Paediatric Suspension",
+          "page": 2
+        },
+        {
+          "title": "3. How to use Calpol Berryblaze Paediatric Suspension",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 6
+        },
+        {
+          "title": "5. How to store Calpol Berryblaze Paediatric Suspension",
+          "page": 7
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "calpol-orange-paediatric-suspension-120-mg-5-ml-suspension",
+      "brand": "Calpol Orange Paediatric Suspension",
+      "ingredients": [
+        "paracetamol"
+      ],
+      "strength": "120 mg/5 ml",
+      "form": "Suspension",
+      "approved": null,
+      "pdf": "https://medsinfoportal.sahpra.org.za/pil/9f7c90dc110b1efa7ac341235748a392.pdf",
+      "sha256": "322d63767eae59d3ba11e592d974c412cc1ecc12fa6b0b9294113609c093154b",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What Calpol Orange Paediatric Suspension is and what is it used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you use Calpol Orange Paediatric Suspension",
+          "page": 2
+        },
+        {
+          "title": "3. How to use Calpol Orange Paediatric Suspension",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 5
+        },
+        {
+          "title": "5. How to store Calpol Orange Paediatric Suspension",
+          "page": 6
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "nurofen-for-children-200-mg-per-5-ml-suspension",
+      "brand": "Nurofen for Children",
+      "ingredients": [
+        "ibuprofen"
+      ],
+      "strength": "200 mg per 5 ml",
+      "form": "Suspension",
+      "approved": "24 January 2025",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2025/02/PIL_Nurofen-for-children4_24012025.pdf",
+      "sha256": "883b64eda91c3308713c2489a862072cdf3f99abf2a812b46293a10f6cf513fb",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What NUROFEN® FOR CHILDREN 4 % is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you use NUROFEN® FOR CHILDREN 4 %",
+          "page": 2
+        },
+        {
+          "title": "3. HOW TO TAKE NUROFEN® FOR CHILDREN 4 %",
+          "page": 9
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 11
+        },
+        {
+          "title": "5. How to store NUROFEN® FOR CHILDREN 4 %",
+          "page": 15
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "nurofen-for-children-orange-100-mg-per-5-ml-suspension",
+      "brand": "Nurofen for Children Orange",
+      "ingredients": [
+        "ibuprofen"
+      ],
+      "strength": "100 mg per 5 ml",
+      "form": "Suspension",
+      "approved": "3 September 2025",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/02/PIL-Nurofen-for-Children-Orange-17Nov2025.pdf",
+      "sha256": "d0c4ef6d16cf181ed18ef496c3a5945668fc3f71fe16bca7eb59cb64d0b3d4ed",
+      "checked": false,
+      "headings": [],
+      "replaces": [
+        "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2022/02/PIL-nfc-sugarfree.pdf"
+      ]
+    },
+    {
+      "id": "nurofen-for-children-strawberry-100-mg-per-5-ml-suspension",
+      "brand": "Nurofen for Children Strawberry",
+      "ingredients": [
+        "ibuprofen"
+      ],
+      "strength": "100 mg per 5 ml",
+      "form": "Suspension",
+      "approved": "3 September 2025",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/02/PIL-Nurofen-for-Children-Strawberry-17Nov2025.pdf",
+      "sha256": "6408bea5c3e1fa67b12ca0793f5e4c3cf5fa8edc08d8c2c892b3e8980d71cc30",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What NUROFEN® for Children STRAWBERRY is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you use NUROFEN® for Children STRAWBERRY",
+          "page": 2
+        },
+        {
+          "title": "3. HOW TO TAKE NUROFEN® FOR CHILDREN STRAWBERRY",
+          "page": 6
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 8
+        },
+        {
+          "title": "5. How to store NUROFEN® for Children STRAWBERRY",
+          "page": 10
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 10
+        }
+      ],
+      "replaces": [
+        "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2022/02/PIL-nfc-strawberry.pdf"
+      ]
     }
   ]
 }

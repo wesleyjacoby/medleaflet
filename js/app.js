@@ -61,8 +61,8 @@ function showMedicine(id) {
       el('div', { className: 'chips' }, chip('Strength', m.strength), chip('Form', m.form))),
     el('p', { className: 'match' }, 'Check that the name, strength and form match your box or bottle.',
       el('span', {}, 'Check the expiry date. Old or opened medicine may no longer be safe to use.')),
-    m.listed ? el('p', { className: 'warn' }, 'MedLeaflet has not checked this entry. It comes from the SAHPRA repository list, which contains mistakes. Open the leaflet and confirm the name, strength and form before you rely on it.') : null,
-    !m.checked && preview && !m.listed ? el('p', { className: 'warn' }, 'PREVIEW: these page numbers have not been checked.') : null,
+    m.checked ? null : el('p', { className: 'warn' }, 'MedLeaflet has not checked this entry, so it may contain mistakes. Open the leaflet and confirm the name, strength and form before you rely on it.'),
+    !m.checked && preview && headings.length ? el('p', { className: 'warn' }, 'PREVIEW: these page numbers have not been checked.') : null,
     headings.length ? el('ul', { className: 'tiles' }, ...headings.map((h) =>
       el('li', {}, external({ href: `${m.pdf}#page=${h.page}`, className: /how to (take|use|give)/i.test(h.title) ? 'dose' : '' },
         sectionName(h.title), el('span', { className: 'page' }, 'page', el('b', {}, String(h.page))))))) : null,
@@ -91,7 +91,8 @@ try {
   listMissing = !listed;
   // A checked entry replaces the imported one for the same file.
   const own = new Set(checked.medicines.map((m) => m.pdf));
-  data = { medicines: [...checked.medicines, ...(listed?.medicines ?? []).filter((m) => !own.has(m.pdf))
+  const holders = new Map((listed?.medicines ?? []).map((m) => [m.pdf, m.holder]));
+  data = { medicines: [...checked.medicines.map((m) => ({ holder: holders.get(m.pdf), ...m })), ...(listed?.medicines ?? []).filter((m) => !own.has(m.pdf))
     .map((m) => ({ ...m, listed: true, checked: false, headings: [] }))] };
   window.addEventListener('hashchange', route);
   route();

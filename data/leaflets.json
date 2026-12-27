@@ -252,6 +252,833 @@
       "sha256": "53936720f76f605481d92ced7b5e2891eeef22cddd3f16294633bb4d1c4b8e8c",
       "checked": false,
       "headings": []
+    },
+    {
+      "id": "panado-tablets-500-mg-tablet",
+      "brand": "Panado Tablets",
+      "ingredients": [
+        "Paracetamol"
+      ],
+      "strength": "500 mg",
+      "form": "Tablet",
+      "approved": "13 August 2025",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2025/11/PIL-S0.pdf",
+      "sha256": "042becd2f88862e16838d06122a2cd510508602e78e6c60e9b212fd2e4a6726d",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What PANADO TABLETS is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take PANADO TABLETS",
+          "page": 1
+        },
+        {
+          "title": "3. How to take PANADO TABLETS",
+          "page": 3
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 4
+        },
+        {
+          "title": "5. How to store PANADO TABLETS",
+          "page": 5
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "calpol-tablets-500-mg-film-coated-tablet",
+      "brand": "Calpol Tablets",
+      "ingredients": [
+        "PARACETAMOL"
+      ],
+      "strength": "500 mg",
+      "form": "Film-coated tablet",
+      "approved": null,
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/09/c074bc4221026f5481b0004f70a425a7.pdf",
+      "sha256": "57d63b99d275dafd9d71ca2f664697e5bcd5c412f8bd0eb0aa8740b011a1d9d1",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What CALPOL TABLETS is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you use CALPOL TABLETS",
+          "page": 1
+        },
+        {
+          "title": "3. How to use CALPOL TABLETS",
+          "page": 2
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 3
+        },
+        {
+          "title": "5. How to store CALPOL TABLETS",
+          "page": 3
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "nurofen-express-200-mg-tablet",
+      "brand": "Nurofen Express",
+      "ingredients": [
+        "Ibuprofen"
+      ],
+      "strength": "200 mg",
+      "form": "Tablet",
+      "approved": "26 January 2024",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/01/Nurofen-expess-approved-PIL_26012024.pdf",
+      "sha256": "6c35d60377aa572f4b3f79f60dadfd02ef8570b509ecd893c0a335e551939906",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What NUROFEN EXPRESS is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take NUROFEN EXPRESS",
+          "page": 2
+        },
+        {
+          "title": "3. How to take NUROFEN EXPRESS",
+          "page": 5
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 6
+        },
+        {
+          "title": "5. How to store NUROFEN EXPRESS",
+          "page": 8
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "disprin-melts-300-mg-tablet",
+      "brand": "Disprin Melts",
+      "ingredients": [
+        "Aspirin"
+      ],
+      "strength": "300 mg",
+      "form": "Tablet",
+      "approved": "6 February 2024",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/02/Disprin-melts_pil_Feb2024.pdf",
+      "sha256": "c61521fa80f1af196f62dfbc91f0b69de3bb1932922e5c00446fcbf5900181ea",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What DISPRIN MELTS is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take DISPRIN MELTS",
+          "page": 2
+        },
+        {
+          "title": "3. How to take DISPRIN MELTS",
+          "page": 5
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 7
+        },
+        {
+          "title": "5. How to store DISPRIN MELTS",
+          "page": 8
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "myprodol-capsules-10-mg-200-mg-250-mg-capsules",
+      "brand": "Myprodol Capsules",
+      "ingredients": [
+        "Codeine phosphate. Ibuprofen. Paracetamol"
+      ],
+      "strength": "10 mg/200 mg/250 mg",
+      "form": "Capsules",
+      "approved": "18 October 2024",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/11/Myprodol-Capsules-PIL-Approval-18-October-2024.pdf",
+      "sha256": "03f063b13f500dd46aaef00dba84f5549c64e158608f97f78142b3225c4b88df",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What MYPRODOL CAPSULES is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take MYPRODOL CAPSULES",
+          "page": 1
+        },
+        {
+          "title": "3. How to take MYPRODOL CAPSULES",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 5
+        },
+        {
+          "title": "5. How to store MYPRODOL CAPSULES",
+          "page": 6
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "stopayne-syrup-blackcurrant-5-mg-6-5-mg-120-mg-per-5-ml-syrup",
+      "brand": "Stopayne Syrup Blackcurrant",
+      "ingredients": [
+        "Codeine phosphate"
+      ],
+      "strength": "5 mg/6,5 mg/120 mg per 5 ml",
+      "form": "Syrup",
+      "approved": "19 October 2026",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/12/STOPAYNE-SYRUP-BLACKCURRANT-B867-0008-1.3.2.1-PIL-Approved.pdf",
+      "sha256": "8c96f6e9b681ea7234fe89f1c194257c4b8537dbda86cfd4bd6d6d4c560bcfdf",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What STOPAYNE® SYRUP BLACKCURRANT is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take STOPAYNE® SYRUP BLACKCURRANT",
+          "page": 2
+        },
+        {
+          "title": "3. How to take STOPAYNE® SYRUP BLACKCURRANT",
+          "page": 10
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 11
+        },
+        {
+          "title": "5. How to store STOPAYNE® SYRUP BLACKCURRANT",
+          "page": 17
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "voltaren-emulgel-12-hour-20-mg-g-gel",
+      "brand": "Voltaren Emulgel 12 Hour",
+      "ingredients": [
+        "Diclofenac sodium"
+      ],
+      "strength": "20 mg/g",
+      "form": "Gel",
+      "approved": "30 November 2022",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2022/12/pil-voltarenemulgel12hour-proposedclean-30Nov22.pdf",
+      "sha256": "a0ab75f1fefa63fb245fb4f1a9b10169298802c949aee7a3d9d0e4b691779009",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What VOLTAREN EMULGEL 12 HOUR is and what it is used for",
+          "page": 3
+        },
+        {
+          "title": "2. WHAT YOU NEED TO KNOW ABOUT VOLTAREN EMULGEL 12 HOUR GEL",
+          "page": 3
+        },
+        {
+          "title": "3. HOW TO USE VOLTAREN EMULGEL 12 HOUR GEL",
+          "page": 6
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 8
+        },
+        {
+          "title": "5. HOW TO STORE VOLTAREN EMULGEL 12 HOUR GEL",
+          "page": 10
+        },
+        {
+          "title": "6. WHAT IS IN THE PACK AND FURTHER INFORMATION",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "allergex-tablets-4-mg-tablet",
+      "brand": "Allergex Tablets",
+      "ingredients": [
+        "Chlorpheniramine maleate"
+      ],
+      "strength": "4 mg",
+      "form": "Tablet",
+      "approved": "8 March 2024",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/03/pil-clean-allergex-tablet-clinical-approved-08.03.2024.pdf",
+      "sha256": "0e11e36ca59c6fbbc6475ad46ef261e007e95aba9314a943078bbbeb24be8e7a",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What ALLERGEX TABLETS is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take ALLERGEX TABLETS",
+          "page": 2
+        },
+        {
+          "title": "3. How to take ALLERGEX TABLETS",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 5
+        },
+        {
+          "title": "5. How to store ALLERGEX TABLETS",
+          "page": 8
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "telfast-180-180-mg-tablet",
+      "brand": "Telfast 180",
+      "ingredients": [
+        "Fexofenadine"
+      ],
+      "strength": "180 mg",
+      "form": "Tablet",
+      "approved": "11 May 2022",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2022/05/pil_clean_telfast180-11-05-2022_APPROVED.pdf",
+      "sha256": "e016a0520a160cf1a0e71aec968881df0808f2ab82f5ee0518aa102ab46304bd",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What TELFAST 180 is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take TELFAST 180",
+          "page": 1
+        },
+        {
+          "title": "3. How to take TELFAST 180",
+          "page": 2
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 3
+        },
+        {
+          "title": "5. How to store TELFAST 180",
+          "page": 4
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "texa-allergy-tablets-and-syrup-10-mg-tablet-1-mg-ml-syrup-tablet-syrup",
+      "brand": "Texa Allergy Tablets and Syrup",
+      "ingredients": [
+        "Cetirizine"
+      ],
+      "strength": "10 mg tablet, 1 mg/ml syrup",
+      "form": "Tablet, syrup",
+      "approved": "12 November 2024",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/11/PIL-Approved-12112024.pdf",
+      "sha256": "17a996595e35c10d9c5359e9a6580b241204cfc369ff04c60750a8d532a4e933",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What TEXA ALLERGY TABLETS is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take TEXA ALLERGY TABLETS",
+          "page": 2
+        },
+        {
+          "title": "3. How to take TEXA ALLERGY TABLETS",
+          "page": 5
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 7
+        },
+        {
+          "title": "5. How to store TEXA ALLERGY TABLETS",
+          "page": 10
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "corenza-c-100-mg-7-5-mg-2-mg-500-mg-500-mg-effervescent-tablet",
+      "brand": "Corenza-C",
+      "ingredients": [
+        "Moroxydine hydrochloride",
+        "Phenylephrine HCl",
+        "Chlorphenamine maleate",
+        "Acetylsalicylic acid"
+      ],
+      "strength": "100 mg/7,5 mg/2 mg/500 mg/500 mg",
+      "form": "Effervescent tablet",
+      "approved": "7 February 2025",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2025/04/pil-corenza-c-post-reg-cl-sahpra-approved-07.02.2025.pdf",
+      "sha256": "d1350de6b0c966d357a45d11c86c34c663b8820448ec1e656cc78662a6498f8c",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What CORENZA-C is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take CORENZA-C",
+          "page": 2
+        },
+        {
+          "title": "3. How to take CORENZA-C",
+          "page": 6
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 7
+        },
+        {
+          "title": "5. How to store CORENZA-C",
+          "page": 10
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "sinutab-3-way-200-mg-30-mg-tablet",
+      "brand": "Sinutab 3-Way",
+      "ingredients": [
+        "Ibuprofen",
+        "Pseudoephedrine"
+      ],
+      "strength": "200 mg/30 mg",
+      "form": "Tablet",
+      "approved": "23 April 2025",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2025/05/23.04.2025-pil-clean_sinutab-3-way_post-reg-cl.pdf",
+      "sha256": "62b53000f58d2bfb4b7889844eda1b79f959cde9f431c477f71d7fc6f00a9576",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What SINUTAB® 3-WAY is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take SINUTAB® 3-WAY",
+          "page": 2
+        },
+        {
+          "title": "3. How to take SINUTAB® 3-WAY",
+          "page": 7
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 9
+        },
+        {
+          "title": "5. How to store SINUTAB® 3-WAY",
+          "page": 12
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "demazin-cold-and-flu-200-mg-30-mg-tablet",
+      "brand": "Demazin Cold and Flu",
+      "ingredients": [
+        "Ibuprofen",
+        "Pseudoephedrine hydrochloride"
+      ],
+      "strength": "200 mg/30 mg",
+      "form": "Tablet",
+      "approved": "4 July 2023",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2023/07/pil_demazin_cold_and_flu_20230704.pdf",
+      "sha256": "5af929f3aa27fd72d61ec307268e9b93d49e97fb34de21f02c8fa23094419399",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What Demazin Cold and Flu is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take Demazin Cold and Flu",
+          "page": 2
+        },
+        {
+          "title": "3. How to take Demazin Cold and Flu",
+          "page": 6
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 7
+        },
+        {
+          "title": "5. How to store Demazin Cold and Flu",
+          "page": 11
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "benylin-four-flu-tablets-12-5-mg-22-5-mg-500-mg-film-coated-tablet",
+      "brand": "Benylin Four Flu Tablets",
+      "ingredients": [
+        "Diphenhydramine hydrochloride . Pseudoephedrine hydrochloride. Paracetamol"
+      ],
+      "strength": "12,5 mg/22,5 mg/500 mg",
+      "form": "Film-coated tablet",
+      "approved": "30 May 2024",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/09/pil-clean_benylin-four-flu-tablets_resp-post-reg-cl_20-12-2.pdf",
+      "sha256": "e90e20b8e9a72c16f6192182ae7da085cf0ef4eed24cc620f810405c062d4cf1",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What BENYLIN FOUR FLU TABLETS is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take BENYLIN FOUR FLU TABLETS",
+          "page": 2
+        },
+        {
+          "title": "3. How to take BENYLIN FOUR FLU TABLETS",
+          "page": 6
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 7
+        },
+        {
+          "title": "5. How to store BENYLIN FOUR FLU TABLETS",
+          "page": 11
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "andolex-alcohol-free-22-5-mg-15-ml-solution",
+      "brand": "Andolex Alcohol Free",
+      "ingredients": [
+        "Benzydamine hydrochloride"
+      ],
+      "strength": "22,5 mg/15 ml",
+      "form": "Solution",
+      "approved": "21 August 2026",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/12/ANDOLEX-ALCOHOL-FREE-510697-0011-1.3.2.1-PIL-Approved-2026.08.21-Thronix.pdf",
+      "sha256": "cf0e425b3ab6e80b02cdbe6cce487138addb1f4bf989d53c4fa38bb7119def66",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What ANDOLEX ALCOHOL FREE is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you use ANDOLEX ALCOHOL FREE",
+          "page": 2
+        },
+        {
+          "title": "3. How to use ANDOLEX ALCOHOL FREE",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 5
+        },
+        {
+          "title": "5. How to store ANDOLEX ALCOHOL FREE",
+          "page": 6
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "gaviscon-liquid-500-mg-sodium-alginate-per-5-ml-suspension",
+      "brand": "Gaviscon Liquid",
+      "ingredients": [
+        "Sodium Alginate. Sodium Bicarbonate"
+      ],
+      "strength": "500 mg sodium alginate per 5 ml",
+      "form": "Suspension",
+      "approved": "20 January 2026",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/08/PIL-Gaviscon-Advance-Aniseed.pdf",
+      "sha256": "76663ae649a25a90e6f8ac8ea79eb97f3d660dd1f9b49b52cfd6819e6467c54a",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What GAVISCON@ ADVANCE ANISEED is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take GAVISCON@ ADVANCE ANISEED",
+          "page": 2
+        },
+        {
+          "title": "3. How to take GAVISCON@ ADVANCE ANISEED",
+          "page": 5
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 6
+        },
+        {
+          "title": "5. How to store GAVISCON@ ADVANCE ANISEED",
+          "page": 7
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "buscopan-0-1-syrup-5-mg-per-5-ml-syrup",
+      "brand": "Buscopan 0,1 % Syrup",
+      "ingredients": [
+        "Hyoscine butylbromide"
+      ],
+      "strength": "5 mg per 5 ml",
+      "form": "Syrup",
+      "approved": "13 April 2022",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2022/05/pil_buscopan-01-syrup-13-04-2022_APPROVED.pdf",
+      "sha256": "b22e1c0954338f8dc8942fb5412f83920c212e8ad59df362e309443b1cb20422",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What BUSCOPAN 0,1 % syrup is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take BUSCOPAN 0,1 % syrup",
+          "page": 2
+        },
+        {
+          "title": "3. How to take BUSCOPAN 0,1 % syrup",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 5
+        },
+        {
+          "title": "5. How to store BUSCOPAN 0,1 % syrup",
+          "page": 6
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "duphalac-syrup-3-3-g-5-ml-syrup",
+      "brand": "Duphalac Syrup",
+      "ingredients": [
+        "Lactulose"
+      ],
+      "strength": "3,3 g/5 ml",
+      "form": "Syrup",
+      "approved": "30 January 2023",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2023/02/Duphalac-approved-PIL.pdf",
+      "sha256": "5bcad1f999af604de55f07c2e1529ebba1bbdb0eba3c9084a9a72c4de795360e",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What DUPHALAC is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take DUPHALAC",
+          "page": 2
+        },
+        {
+          "title": "3. How to take DUPHALAC",
+          "page": 5
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 6
+        },
+        {
+          "title": "5. How to store DUPHALAC",
+          "page": 8
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "mylocort-cream-and-ointment-1-g-100-g-cream-ointment",
+      "brand": "Mylocort Cream and Ointment",
+      "ingredients": [
+        "Hydrocortisone acetate"
+      ],
+      "strength": "1 g/100 g",
+      "form": "Cream, ointment",
+      "approved": "31 December 2023",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/03/MYLOCORT_Range_1mg_100g_ZA_MYLOCOMB_2312_00_EPIL_20231231.pdf",
+      "sha256": "256ce482e192d657aa28dc43c8e814a1333135da4803a7d5c83aac578eea3af2",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What MYLOCORT is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you use MYLOCORT",
+          "page": 2
+        },
+        {
+          "title": "3. How to use MYLOCORT",
+          "page": 6
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 7
+        },
+        {
+          "title": "5. How to store MYLOCORT",
+          "page": 9
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bactroban-topical-20-mg-g-ointment",
+      "brand": "Bactroban Topical",
+      "ingredients": [
+        "Mupirocin"
+      ],
+      "strength": "20 mg/g",
+      "form": "Ointment",
+      "approved": "3 March 2016",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/02/132-pil-approved-bactro-top-gds13-20160303.pdf",
+      "sha256": "bb3af3b9f2f4f1145aaedb48331f53bebb21cefd908652b828c436ffa024b690",
+      "checked": false,
+      "headings": []
+    },
+    {
+      "id": "zovirax-suspension-200-mg-per-5-ml-suspension",
+      "brand": "Zovirax Suspension",
+      "ingredients": [
+        "Aciclovir"
+      ],
+      "strength": "200 mg per 5 ml",
+      "form": "Suspension",
+      "approved": "31 October 2025",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2025/11/Zovirax-Suspension-PIL.pdf",
+      "sha256": "950d6655ab0aa33f9ffcfac94ca95f885ee92985c7be3291825647e08876dce5",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What ZOVIRAX SUSPENSION is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take ZOVIRAX SUSPENSION",
+          "page": 2
+        },
+        {
+          "title": "3. HOW TO TAKE ZOVIRAX SUSPENSION",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 5
+        },
+        {
+          "title": "5. How to store ZOVIRAX SUSPENSION",
+          "page": 7
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "clarityne-tablet-and-syrup-10-mg-tablet-5-mg-per-5-ml-syrup-tablet-syrup",
+      "brand": "Clarityne Tablet and Syrup",
+      "ingredients": [
+        "loratadine"
+      ],
+      "strength": "10 mg tablet, 5 mg per 5 ml syrup",
+      "form": "Tablet, syrup",
+      "approved": "31 October 2018",
+      "pdf": "https://www.sahpra.org.za/wp-content/uploads/2021/02/Clarityne-Tablet-Syrup-PIL_Bayer_MCC-Format31-October-2018.pdf",
+      "sha256": "7e6e0dfdfabedac817b9b895fd02245a30eb8adc4e4286ea8638ccd40ecb3cf9",
+      "checked": false,
+      "headings": []
+    },
+    {
+      "id": "canesten-topical-cream-10-mg-g-cream",
+      "brand": "Canesten Topical Cream",
+      "ingredients": [
+        "Clotrimazole"
+      ],
+      "strength": "10 mg/g",
+      "form": "Cream",
+      "approved": null,
+      "pdf": "https://www.sahpra.org.za/wp-content/uploads/2020/02/Canesten-Topical-Cream_PIL_Bayer_MCC-format-01-April-1995.pdf",
+      "sha256": "38d8a98439ee49b7a915c0c48f8763dcf8e02cfde77d44c3d98975b7eb1b4762",
+      "checked": false,
+      "headings": []
     }
   ]
 }

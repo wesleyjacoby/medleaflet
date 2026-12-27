@@ -9,7 +9,10 @@ const HOST = 'pi-pil-repository.sahpra.org.za';
 const MEDSINFO = 'medsinfoportal.sahpra.org.za';
 export const isLeafletAddress = (link) => {
   const url = new URL(link);
-  return url.protocol === 'https:' && (url.hostname === HOST || (url.hostname === MEDSINFO && url.pathname.startsWith('/pil/')));
+  return url.protocol === 'https:' && (url.hostname === HOST
+    || (url.hostname === MEDSINFO && url.pathname.startsWith('/pil/'))
+    // Older leaflets in the repository's list are stored on SAHPRA's main website.
+    || (url.hostname === 'www.sahpra.org.za' && url.pathname.startsWith('/wp-content/uploads/')));
 };
 const HEADERS = { 'user-agent': 'medleaflet-check' };
 const pause = () => new Promise((r) => setTimeout(r, 3000));

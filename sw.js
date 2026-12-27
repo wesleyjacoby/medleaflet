@@ -1,6 +1,6 @@
 // Network first, so data fixes reach people; cache is the offline fallback.
 // Bump CACHE when files are added or removed. Leaflet PDFs are never cached.
-const CACHE = 'medleaflet-v1';
+const CACHE = 'medleaflet-v2';
 const SHELL = ['./', 'index.html', 'styles.css', 'js/app.js', 'js/search.js', 'data/leaflets.json', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {

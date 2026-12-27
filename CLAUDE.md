@@ -29,6 +29,7 @@ owner or their household out of files and commit messages.
 ## Layout
 - `index.html`, `styles.css`, `js/app.js` (views), `js/search.js`, `sw.js`. No build step.
 - `scripts/check-links.mjs` (`npm run check`) reports broken, changed or superseded links; tests in `test/`.
+- `PRODUCT.md` and `DESIGN.md`: product facts and design rules.
 - `data/leaflets.json`: the only data. `scripts/add-leaflet.mjs` adds entries (needs `pdfjs-dist`).
 - `?preview=1` shows unchecked headings for checking. Testing aid only.
 
@@ -43,6 +44,6 @@ The SAHPRA repository does not hold every registered medicine. The registered pr
 2. Done: stale link check (`npm run check`). Run it before each release.
 3. No terms of use found for the repository (Dec 2026). Ask SAHPRA in writing before any bulk
    collection; fetch slowly, and only what is needed. Its homepage carried a hidden spam link.
-4. Design pass with Impeccable. It should look different from the owner's other apps.
+4. Done: design pass (see PRODUCT.md and DESIGN.md). Impeccable's independent finish review not run.
 5. Test on Android: open, jump to page, add to home screen, offline.
 6. Before public release: contact address (privacy note is in the footer), "report a wrong leaflet" link.

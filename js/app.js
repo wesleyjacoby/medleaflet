@@ -14,9 +14,13 @@ function el(tag, props = {}, ...children) {
 const external = (props, ...c) => el('a', { target: '_blank', rel: 'noopener', ...props }, ...c);
 const NOT_FOUND = 'No leaflet found here. This app does not list every medicine, and neither does the SAHPRA leaflet repository, so this says nothing about the medicine. Check the paper leaflet in the box, or ask a pharmacist.';
 
+// Short names for the six standard sections, so tiles stay readable. Page numbers come from the data.
+const SECTIONS = ['What it is for', 'Before you take it', 'How to take it', 'Side effects', 'How to store it', 'Pack and other information'];
+const sectionName = (title) => SECTIONS[parseInt(title, 10) - 1] ?? title;
+
 function showSearch() {
-  const input = el('input', { type: 'search', value: lastQuery, placeholder: 'Brand or ingredient', ariaLabel: 'Brand or ingredient' });
-  const results = el('div');
+  const input = el('input', { id: 'q', type: 'search', value: lastQuery, placeholder: 'Brand or ingredient', autocomplete: 'off' });
+  const results = el('div', { className: 'results' });
   const update = () => {
     lastQuery = input.value;
     const found = search(data.medicines, lastQuery);
@@ -27,28 +31,35 @@ function showSearch() {
         el('strong', {}, m.brand), el('small', {}, `${m.strength}, ${m.form}`))))));
   };
   input.addEventListener('input', update);
-  view.replaceChildren(input, results);
+  view.replaceChildren(
+    el('div', { className: 'card' }, el('label', { htmlFor: 'q' }, 'Type the name on your box'), input),
+    results);
   update();
 }
 
 function showMedicine(id) {
   const m = data.medicines.find((x) => x.id === id);
-  if (!m) return view.replaceChildren(el('p', { className: 'warn' }, NOT_FOUND));
+  const back = el('a', { href: '#/', className: 'back' }, '‹ Back to search');
+  if (!m) return view.replaceChildren(back, el('p', { className: 'warn' }, NOT_FOUND));
 
   const headings = (m.checked || preview) ? m.headings ?? [] : [];
-  view.replaceChildren(
-    el('p', {}, el('a', { href: '#/' }, '‹ Back to search')),
-    el('h2', {}, m.brand),
-    el('p', {}, `${m.strength}, ${m.form}`),
-    el('p', {}, `Leaflet approved: ${m.approved ?? 'date not recorded'}`),
-    el('p', { className: 'warn' }, 'Check that the name, strength and form match your bottle or box. Check the expiry date. Old or opened medicine may no longer be safe to use.'),
-    external({ className: 'btn', href: m.pdf }, 'Open leaflet (PDF)'),
+  const chip = (label, value) => el('div', {}, label, el('strong', {}, value));
+  view.replaceChildren(...[
+    back,
+    el('div', { className: 'card' },
+      el('h2', {}, m.brand),
+      m.ingredients?.length ? el('p', {}, m.ingredients.join(', ')) : null,
+      el('div', { className: 'chips' }, chip('Strength', m.strength), chip('Form', m.form))),
+    el('p', { className: 'match' }, 'Check that the name, strength and form match your box or bottle.',
+      el('span', {}, 'Check the expiry date. Old or opened medicine may no longer be safe to use.')),
     !m.checked && preview ? el('p', { className: 'warn' }, 'PREVIEW: these page numbers have not been checked.') : null,
-    headings.length ? el('ul', {}, ...headings.map((h) =>
+    headings.length ? el('ul', { className: 'tiles' }, ...headings.map((h) =>
       el('li', {}, external({ href: `${m.pdf}#page=${h.page}`, className: /how to (take|use|give)/i.test(h.title) ? 'dose' : '' },
-        el('span', { className: 'page' }, `p. ${h.page}`), h.title)))) : null,
-    headings.length ? el('p', {}, 'If the PDF opens at page 1, scroll to the page number shown.') : null,
-  );
+        sectionName(h.title), el('span', { className: 'page' }, 'page', el('b', {}, String(h.page))))))) : null,
+    headings.length ? el('p', { className: 'note' }, 'If the PDF opens at page 1, scroll to the page number shown.') : null,
+    external({ className: 'btn', href: m.pdf }, 'Open the whole leaflet (PDF)'),
+    el('p', { className: 'note' }, `Leaflet approved: ${m.approved ?? 'date not recorded'}`),
+  ].filter(Boolean));
   window.scrollTo(0, 0);
 }
 

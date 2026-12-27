@@ -32,11 +32,11 @@ owner or their household out of files and commit messages.
 - `?preview=1` shows unchecked headings for checking. Testing aid only.
 
 ## State
-Working skeleton. One real entry (Panado Paediatric Syrup), `checked: false`; its page numbers
-came from an automated reading and are unverified. The script is tested only on made-up PDFs; heading detection has not met a real leaflet.
+Working skeleton. Three real entries, all `checked: false`, so their page numbers are unverified.
+Heading detection has been tried on three real leaflets.
 
 ## Next, in order
-1. Run the script on five real leaflets bought in South Africa; fix heading detection as needed.
+1. A person checks the three entries; try more real leaflets (five wanted) and fix detection.
 2. Check for stale or replaced links (a script that reports 404s and newer approval dates).
 3. Read the repository's terms of use before any bulk collection. robots.txt (stored copy,
    Oct 2026) only disallowed /wp-admin/. Fetch slowly, and only what is needed.

@@ -3,19 +3,118 @@
     {
       "id": "panado-paediatric-syrup",
       "brand": "Panado Paediatric Syrup",
-      "ingredients": ["paracetamol"],
+      "ingredients": [
+        "paracetamol"
+      ],
       "strength": "120 mg/5 ml",
       "form": "Syrup",
       "approved": "30 January 2024",
       "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/03/Current-approved-PIL_Panado-Paed-Syr_30Jan2024.pdf",
+      "sha256": "721bbdd7d2e12f32042b44516d443becacb917468016cd7a70a95e8220fbf4cc",
       "checked": false,
       "headings": [
-        { "title": "1. What Panado Paediatric Syrup is and what it is used for", "page": 1 },
-        { "title": "2. What you need to know before you use Panado Paediatric Syrup", "page": 1 },
-        { "title": "3. How to take Panado Paediatric Syrup", "page": 3 },
-        { "title": "4. Possible side effects", "page": 4 },
-        { "title": "5. How to store Panado Paediatric Syrup", "page": 6 },
-        { "title": "6. Contents of the pack and other information", "page": 6 }
+        {
+          "title": "1. What Panado Paediatric Syrup is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you use Panado Paediatric Syrup",
+          "page": 1
+        },
+        {
+          "title": "3. How to take Panado Paediatric Syrup",
+          "page": 3
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 4
+        },
+        {
+          "title": "5. How to store Panado Paediatric Syrup",
+          "page": 6
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "xefo-rapid-8-mg-film-coated-tablet",
+      "brand": "Xefo Rapid",
+      "ingredients": [
+        "lornoxicam"
+      ],
+      "strength": "8 mg",
+      "form": "Film-coated tablet",
+      "approved": "1 December 2021",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2022/01/pil.pdf",
+      "sha256": "19e3d5157cc11054409f3c551cc8295f7e02fd9f4040b8704346413cb886594b",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What XEFO® RAPID is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take XEFO® RAPID",
+          "page": 2
+        },
+        {
+          "title": "3. How to take XEFO® RAPID",
+          "page": 5
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 6
+        },
+        {
+          "title": "5. How to store XEFO® RAPID",
+          "page": 8
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "imodium-2-mg-tablet",
+      "brand": "Imodium",
+      "ingredients": [
+        "loperamide hydrochloride"
+      ],
+      "strength": "2 mg",
+      "form": "Tablet",
+      "approved": "28 November 2023",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/01/Imodium-2-mg_Final-Approved-PIL-_28-Nov-2023.pdf",
+      "sha256": "aff9f014dfca25035472a5c7320f2cc1bf56807a86003047976cb08b805d173a",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What IMODIUM® 2 mg is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take IMODIUM® 2 mg",
+          "page": 2
+        },
+        {
+          "title": "3. How to take IMODIUM® 2 mg",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 6
+        },
+        {
+          "title": "5. How to store IMODIUM® 2 mg",
+          "page": 8
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 8
+        }
       ]
     }
   ]

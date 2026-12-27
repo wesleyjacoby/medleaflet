@@ -36,14 +36,28 @@ else {
 const sha256 = createHash('sha256').update(new Uint8Array(bytes)).digest('hex');
 const pdf = await getDocument({ data: new Uint8Array(bytes), verbosity: 0 }).promise;
 
-// Leaflets usually list the headings on page 1 too, so the LAST match of each number wins.
+// Leaflets usually list the headings on page 1 too, so the LAST match of each number gives the page.
+// The list's title is used when the one above the section is the same or cut off by a line wrap.
 const found = new Map();
+const listed = new Map();
+const plain = (t) => t.replace(/\s+/g, '').toLowerCase();
 for (let page = 1; page <= pdf.numPages; page++) {
   const { items } = await (await pdf.getPage(page)).getTextContent();
   const text = items.map((i) => i.str + (i.hasEOL ? '\n' : '')).join('');
-  for (const line of text.split('\n')) {
-    const m = line.replace(/\s+/g, ' ').trim().match(/^([1-6])\s*\.\s*((?:What|How|Possible|Contents)\b.*)$/i);
-    if (m) found.set(Number(m[1]), { title: `${m[1]}. ${m[2].replace(/[:.]+$/, '')}`, page });
+  // Some fonts put symbols in private-use characters, which show as empty boxes.
+  const lines = text.replace(/\p{Co}/gu, '').split('\n').map((l) => l.replace(/\s+/g, ' ').trim());
+  for (const [i, line] of lines.entries()) {
+    const m = line.match(/^([1-6])\s*\.\s*((?:What|How|Possible|Contents)\b.*)$/i);
+    if (!m) continue;
+    const n = Number(m[1]);
+    const title = `${n}. ${m[2].replace(/[:.]+$/, '')}`;
+    if (!listed.has(n)) listed.set(n, title);
+    const full = listed.get(n);
+    // A wrapped heading: add the next line if that makes it end like the list's title.
+    const lastWord = plain(full.split(' ').at(-1));
+    const joined = `${title} ${lines[i + 1] ?? ''}`.replace(/[:. ]+$/, '');
+    const whole = !plain(title).endsWith(lastWord) && plain(joined).endsWith(lastWord) ? joined : title;
+    found.set(n, { title: plain(full).startsWith(plain(title)) ? full : whole, page });
   }
 }
 let headings = [1, 2, 3, 4, 5, 6].map((n) => found.get(n)).filter(Boolean);

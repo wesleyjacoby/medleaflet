@@ -30,7 +30,9 @@ owner or their household out of files and commit messages.
 - `index.html`, `styles.css`, `js/app.js` (views), `js/search.js`, `sw.js`. No build step.
 - `scripts/check-links.mjs` (`npm run check`) reports broken, changed or superseded links; tests in `test/`.
 - `PRODUCT.md` and `DESIGN.md`: product facts and design rules.
-- `data/leaflets.json`: the only data. `scripts/add-leaflet.mjs` adds entries (needs `pdfjs-dist`).
+- `data/listed.json`: link-only entries from the repository list (`npm run import`), unchecked, never
+  with headings. Owner decided (Dec 2026) to publish it without asking SAHPRA first.
+- `data/leaflets.json`: hand-added entries, which override listed ones. `scripts/add-leaflet.mjs` adds entries (needs `pdfjs-dist`).
 - `?preview=1` shows unchecked headings for checking. Testing aid only.
 
 ## State

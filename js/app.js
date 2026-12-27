@@ -4,6 +4,9 @@ const view = document.getElementById('view');
 // Add ?preview=1 to the address to see headings that have not been checked yet.
 const preview = new URLSearchParams(location.search).has('preview');
 let data = { medicines: [] };
+let listMissing = false;
+const LIMIT = 40;
+const LIST_MISSING = 'The full medicine list could not be loaded, so most medicines are missing here. Check your connection and try again, or ask a pharmacist.';
 let lastQuery = '';
 
 function el(tag, props = {}, ...children) {
@@ -25,10 +28,15 @@ function showSearch() {
     lastQuery = input.value;
     const found = search(data.medicines, lastQuery);
     if (lastQuery.trim().length < 2) return results.replaceChildren();
-    if (!found.length) return results.replaceChildren(el('p', { className: 'warn' }, NOT_FOUND));
-    results.replaceChildren(el('ul', {}, ...found.map((m) =>
+    if (!found.length) return results.replaceChildren(el('p', { className: 'warn' }, listMissing ? LIST_MISSING : NOT_FOUND));
+    results.replaceChildren(...[el('ul', {}, ...found.slice(0, LIMIT).map((m) =>
       el('li', {}, el('a', { href: `#/m/${encodeURIComponent(m.id)}` },
-        el('strong', {}, m.brand), el('small', {}, `${m.strength}, ${m.form}`))))));
+        el('strong', {}, m.brand),
+        el('small', {}, `${m.strength}, ${m.form}`),
+        el('small', {}, [m.holder, m.approved && `approved ${m.approved}`].filter(Boolean).join(', ')))))),
+      found.length > LIMIT ? el('p', { className: 'note' }, `Showing ${LIMIT} of ${found.length}. Type more of the name, or add the strength.`) : null,
+      listMissing ? el('p', { className: 'warn' }, LIST_MISSING) : null,
+    ].filter(Boolean));
   };
   input.addEventListener('input', update);
   view.replaceChildren(
@@ -49,10 +57,12 @@ function showMedicine(id) {
     el('div', { className: 'card' },
       el('h2', {}, m.brand),
       m.ingredients?.length ? el('p', {}, m.ingredients.join(', ')) : null,
+      m.holder ? el('p', {}, m.holder) : null,
       el('div', { className: 'chips' }, chip('Strength', m.strength), chip('Form', m.form))),
     el('p', { className: 'match' }, 'Check that the name, strength and form match your box or bottle.',
       el('span', {}, 'Check the expiry date. Old or opened medicine may no longer be safe to use.')),
-    !m.checked && preview ? el('p', { className: 'warn' }, 'PREVIEW: these page numbers have not been checked.') : null,
+    m.listed ? el('p', { className: 'warn' }, 'MedLeaflet has not checked this entry. It comes from the SAHPRA repository list, which contains mistakes. Open the leaflet and confirm the name, strength and form before you rely on it.') : null,
+    !m.checked && preview && !m.listed ? el('p', { className: 'warn' }, 'PREVIEW: these page numbers have not been checked.') : null,
     headings.length ? el('ul', { className: 'tiles' }, ...headings.map((h) =>
       el('li', {}, external({ href: `${m.pdf}#page=${h.page}`, className: /how to (take|use|give)/i.test(h.title) ? 'dose' : '' },
         sectionName(h.title), el('span', { className: 'page' }, 'page', el('b', {}, String(h.page))))))) : null,
@@ -68,10 +78,21 @@ function route() {
   match ? showMedicine(decodeURIComponent(match[1])) : showSearch();
 }
 
-try {
-  const response = await fetch('data/leaflets.json');
+const load = async (path) => {
+  const response = await fetch(path);
   if (!response.ok) throw new Error(response.status);
-  data = await response.json();
+  return response.json();
+};
+try {
+  const [checked, listed] = await Promise.all([
+    load('data/leaflets.json'),
+    load('data/listed.json').catch(() => null),
+  ]);
+  listMissing = !listed;
+  // A checked entry replaces the imported one for the same file.
+  const own = new Set(checked.medicines.map((m) => m.pdf));
+  data = { medicines: [...checked.medicines, ...(listed?.medicines ?? []).filter((m) => !own.has(m.pdf))
+    .map((m) => ({ ...m, listed: true, checked: false, headings: [] }))] };
   window.addEventListener('hashchange', route);
   route();
 } catch {

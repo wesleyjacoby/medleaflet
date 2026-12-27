@@ -32,6 +32,11 @@ test('ignores other forms, strengths and older versions', () => {
   ]), []);
 });
 
+test('a decimal point changes the strength', () => {
+  const list = [row('EXAMPLE', 'Tablets', '2,5 mg', '10/03/2022', 'old.pdf'), row('EXAMPLE', 'Tablets', '25 mg', '28/11/2023', 'new.pdf')];
+  assert.deepEqual(compareWithList(entry, list), []);
+});
+
 test('reports a link that left the list', () => {
   assert.equal(compareWithList(entry, []).length, 1);
 });

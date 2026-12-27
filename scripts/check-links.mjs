@@ -8,7 +8,9 @@ const HOST = 'pi-pil-repository.sahpra.org.za';
 const HEADERS = { 'user-agent': 'medleaflet-check' };
 const pause = () => new Promise((r) => setTimeout(r, 3000));
 
-const clean = (s = '') => s.replace(/&amp;/g, '&').toLowerCase().replace(/[^a-z0-9]+/g, '');
+// Decimal points are kept: 2.5 mg must never match 25 mg.
+export const clean = (s = '') => s.replace(/&amp;/g, '&').toLowerCase()
+  .replace(/(\d),(\d)/g, '$1.$2').replace(/(?<!\d)\.|\.(?!\d)/g, '').replace(/[^a-z0-9.]+/g, '');
 const link = (row) => row.ninja_column_7?.match(/href="([^"]+)"/)?.[1];
 /** dd/mm/yyyy or "30 June 2026" as a sortable yyyy-mm-dd, or null. */
 export function isoDate(text = '') {
@@ -53,7 +55,7 @@ export async function checkFile(entry, get = fetch) {
 }
 
 /** The same requests a browser makes to show the repository's table. */
-async function fetchList() {
+export async function fetchList() {
   const get = async (url) => {
     const res = await fetch(url, { headers: HEADERS });
     if (!res.ok) throw new Error(`${res.status} from ${url}`);

@@ -1091,7 +1091,7 @@
       "approved": "3 June 2025",
       "pdf": "https://medsinfoportal.sahpra.org.za/pil/47f799b2038abfc91b9c4d7c4a0b73ad.pdf",
       "sha256": "f115023224c0c68e7b2c26bec4405e4fafafd4f2960a984019d7da70f97d2765",
-      "checked": false,
+      "checked": true,
       "headings": [
         {
           "title": "1. What Calpol Berryblaze Paediatric Suspension is and what is it used for",
@@ -1130,7 +1130,7 @@
       "approved": null,
       "pdf": "https://medsinfoportal.sahpra.org.za/pil/9f7c90dc110b1efa7ac341235748a392.pdf",
       "sha256": "322d63767eae59d3ba11e592d974c412cc1ecc12fa6b0b9294113609c093154b",
-      "checked": false,
+      "checked": true,
       "headings": [
         {
           "title": "1. What Calpol Orange Paediatric Suspension is and what is it used for",
@@ -1169,7 +1169,7 @@
       "approved": "24 January 2025",
       "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2025/02/PIL_Nurofen-for-children4_24012025.pdf",
       "sha256": "883b64eda91c3308713c2489a862072cdf3f99abf2a812b46293a10f6cf513fb",
-      "checked": false,
+      "checked": true,
       "headings": [
         {
           "title": "1. What NUROFEN® FOR CHILDREN 4 % is and what it is used for",
@@ -1225,7 +1225,7 @@
       "approved": "3 September 2025",
       "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/02/PIL-Nurofen-for-Children-Strawberry-17Nov2025.pdf",
       "sha256": "6408bea5c3e1fa67b12ca0793f5e4c3cf5fa8edc08d8c2c892b3e8980d71cc30",
-      "checked": false,
+      "checked": true,
       "headings": [
         {
           "title": "1. What NUROFEN® for Children STRAWBERRY is and what it is used for",

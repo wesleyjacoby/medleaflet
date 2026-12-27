@@ -1,0 +1,45 @@
+# MedLeaflet
+
+Public PWA: search a medicine sold in South Africa and open its patient leaflet.
+Domain considered: medleaflet.co.za. Hosting: GitHub Pages.
+
+## Decisions already made
+- Link to the PDF on the SAHPRA repository. Never republish leaflet text or host copies of PDFs.
+  (Company copyright in package inserts is likely: Biotech v Beecham, SCA 2002. Not legal advice.)
+- Table of contents per leaflet; each heading opens the PDF at `#page=N`.
+  Page numbers are always visible because some viewers (seen on an iPad in testing) ignore `#page`.
+- A standalone app for the general public. No aviation content here.
+- Web app first. Native Android only if Android testing shows links download the file
+  or ignore the page number.
+
+## Safety rules (do not weaken)
+1. Never extract, summarise or calculate doses. No dose calculator.
+2. A leaflet matches an exact product, strength and form. Never substitute a similar one.
+3. No leaflet found: say so and "Ask a pharmacist". Absence says nothing about safety.
+4. Headings show only when `checked: true`, meaning a person compared every page number
+   with the PDF. If extraction is doubtful, store no headings.
+5. Show the approval date, the old-medicine warning and the poisons helpline (0861 555 777).
+6. Do not imply a link with SAHPRA or any medicine company.
+7. No analytics or logging of what people search for without the owner's decision (health data, POPIA).
+
+## Public repository
+This repo will become public. Keep names, contact details, local paths and anything about the
+owner or their household out of files and commit messages.
+
+## Layout
+- `index.html`, `styles.css`, `js/app.js` (views), `js/search.js`, `sw.js`. No build step.
+- `data/leaflets.json`: the only data. `scripts/add-leaflet.mjs` adds entries (needs `pdfjs-dist`).
+- `?preview=1` shows unchecked headings for checking. Testing aid only.
+
+## State
+Working skeleton. One real entry (Panado Paediatric Syrup), `checked: false`; its page numbers
+came from an automated reading and are unverified. The script is tested only on a made-up PDF.
+
+## Next, in order
+1. Run the script on five real leaflets bought in South Africa; fix heading detection as needed.
+2. Check for stale or replaced links (a script that reports 404s and newer approval dates).
+3. Read the repository's terms of use before any bulk collection. robots.txt (stored copy,
+   Oct 2026) only disallowed /wp-admin/. Fetch slowly, and only what is needed.
+4. Design pass with Impeccable. It should look different from the owner's other apps.
+5. Test on Android: open, jump to page, add to home screen, offline.
+6. Before public release: privacy note, contact address, "report a wrong leaflet" link.

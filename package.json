@@ -1,0 +1,12 @@
+{
+  "name": "medleaflet",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "add": "node scripts/add-leaflet.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}

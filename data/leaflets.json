@@ -1,0 +1,22 @@
+{
+  "medicines": [
+    {
+      "id": "panado-paediatric-syrup",
+      "brand": "Panado Paediatric Syrup",
+      "ingredients": ["paracetamol"],
+      "strength": "120 mg/5 ml",
+      "form": "Syrup",
+      "approved": "30 January 2024",
+      "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/03/Current-approved-PIL_Panado-Paed-Syr_30Jan2024.pdf",
+      "checked": false,
+      "headings": [
+        { "title": "1. What Panado Paediatric Syrup is and what it is used for", "page": 1 },
+        { "title": "2. What you need to know before you use Panado Paediatric Syrup", "page": 1 },
+        { "title": "3. How to take Panado Paediatric Syrup", "page": 3 },
+        { "title": "4. Possible side effects", "page": 4 },
+        { "title": "5. How to store Panado Paediatric Syrup", "page": 6 },
+        { "title": "6. Contents of the pack and other information", "page": 6 }
+      ]
+    }
+  ]
+}

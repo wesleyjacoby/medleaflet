@@ -1,0 +1,16 @@
+/* Placeholder styling. Redesign with Impeccable. */
+:root { --ink:#14201a; --bg:#fbfbf8; --line:#d8ddd6; --accent:#14532d; --warn:#fff4d6; }
+* { box-sizing: border-box; }
+body { margin:0 auto; max-width:40rem; padding:1rem; font:1.05rem/1.5 system-ui,sans-serif; color:var(--ink); background:var(--bg); }
+h1 { margin:0; font-size:1.6rem; } h1 a { color:var(--accent); text-decoration:none; }
+header p { margin:0 0 1rem; }
+input { width:100%; font:inherit; padding:.8rem; border:2px solid var(--accent); border-radius:.5rem; }
+ul { list-style:none; padding:0; }
+li a, .btn { display:block; padding:.85rem; border-bottom:1px solid var(--line); color:inherit; text-decoration:none; }
+li a small { display:block; }
+a.dose { font-weight:700; border-left:5px solid var(--accent); }
+.page { float:right; margin-left:1rem; }
+.btn { background:var(--accent); color:#fff; border-radius:.5rem; text-align:center; }
+.warn { background:var(--warn); padding:.75rem; border-radius:.5rem; }
+footer { margin-top:2rem; border-top:1px solid var(--line); font-size:.9rem; }
+.help { font-weight:700; color:#9b1c1c; }

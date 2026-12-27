@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "start": "python3 -m http.server 8000",
-    "add": "node scripts/add-leaflet.mjs"
+    "add": "node scripts/add-leaflet.mjs",
+    "check": "node scripts/check-links.mjs",
+    "test": "node --test"
   },
   "dependencies": {
     "pdfjs-dist": "^6.5.438"

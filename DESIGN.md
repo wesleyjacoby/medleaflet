@@ -22,3 +22,5 @@ the box, then the leaflet opened out as section tiles. Tokens live in `styles.cs
 - Red is reserved for the helpline, which is fixed to the bottom of every screen.
 - Motion: tiles rise once when a medicine opens; off when the phone asks for reduced motion.
 - Tiles use short names for the six standard sections; the page number is always visible.
+- The search screen has the masthead (icon, two-tone name, one line). Medicine screens keep a small
+  plain name, so the medicine's own name leads.

@@ -23,6 +23,12 @@ ul { list-style:none; padding:0; }
 header { padding:0 .25rem .75rem; }
 .brand { font-size:1.1rem; font-weight:750; }
 .brand a { color:var(--ink); text-decoration:none; display:inline-block; padding:.4rem 0; }
+.brand img, .tagline { display:none; }
+.home .brand { font-size:1.75rem; letter-spacing:-.02em; }
+.home .brand a { display:inline-flex; align-items:center; gap:.65rem; }
+.home .brand img { display:block; border-radius:.75rem; box-shadow:var(--shadow); }
+.home .brand b { color:var(--accent); }
+.home .tagline { display:block; color:var(--dim); }
 .back { display:inline-block; padding:.5rem .25rem; margin-bottom:.25rem; }
 
 .card { background:linear-gradient(145deg, var(--sky) 10%, var(--mid) 55%, var(--apricot)); border-radius:1.4rem; padding:1.15rem; }

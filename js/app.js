@@ -77,6 +77,8 @@ function showMedicine(id) {
 
 function route() {
   const match = location.hash.match(/^#\/m\/(.+)$/);
+  // The large masthead is for the search screen; on a medicine page the medicine's name leads.
+  document.body.classList.toggle('home', !match);
   match ? showMedicine(decodeURIComponent(match[1])) : showSearch();
 }
 

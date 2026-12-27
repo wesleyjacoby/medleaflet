@@ -37,7 +37,7 @@ owner or their household out of files and commit messages.
 - `?preview=1` shows unchecked headings for checking. Testing aid only.
 
 ## State
-Working skeleton. Three real entries, all with page numbers checked by a person.
+Live on GitHub Pages. Hand-added entries with tiles have had their page numbers checked by a person.
 Heading detection has been tried on three real leaflets.
 The SAHPRA repository does not hold every registered medicine. The registered products database
 (https://medapps.sahpra.org.za:6006/) confirms registrations but has no leaflets.

@@ -34,6 +34,8 @@ owner or their household out of files and commit messages.
 ## State
 Working skeleton. Three real entries, all `checked: false`, so their page numbers are unverified.
 Heading detection has been tried on three real leaflets.
+The SAHPRA repository does not hold every registered medicine. The registered products database
+(https://medapps.sahpra.org.za:6006/) confirms registrations but has no leaflets.
 
 ## Next, in order
 1. A person checks the three entries; try more real leaflets (five wanted) and fix detection.

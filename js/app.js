@@ -12,7 +12,7 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 const external = (props, ...c) => el('a', { target: '_blank', rel: 'noopener', ...props }, ...c);
-const NOT_FOUND = 'No leaflet found here. That says nothing about the medicine. Ask a pharmacist.';
+const NOT_FOUND = 'No leaflet found here. This app does not list every medicine, and neither does the SAHPRA leaflet repository, so this says nothing about the medicine. Check the paper leaflet in the box, or ask a pharmacist.';
 
 function showSearch() {
   const input = el('input', { type: 'search', value: lastQuery, placeholder: 'Brand or ingredient', ariaLabel: 'Brand or ingredient' });

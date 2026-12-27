@@ -68,6 +68,7 @@ function showMedicine(id) {
         sectionName(h.title), el('span', { className: 'page' }, 'page', el('b', {}, String(h.page))))))) : null,
     headings.length ? el('p', { className: 'note' }, 'If the PDF opens at page 1, scroll to the page number shown.') : null,
     external({ className: 'btn', href: m.pdf }, 'Open the whole leaflet (PDF)'),
+    el('p', { className: 'note' }, 'SAHPRA’s server can be slow. If the screen stays white, wait up to 30 seconds before going back.'),
     el('p', { className: 'note' }, `Leaflet approved: ${m.approved ?? 'date not recorded'}`),
   ].filter(Boolean));
   window.scrollTo(0, 0);

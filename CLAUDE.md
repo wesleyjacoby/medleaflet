@@ -33,13 +33,13 @@ owner or their household out of files and commit messages.
 - `?preview=1` shows unchecked headings for checking. Testing aid only.
 
 ## State
-Working skeleton. Three real entries, all `checked: false`, so their page numbers are unverified.
+Working skeleton. Three real entries, all with page numbers checked by a person.
 Heading detection has been tried on three real leaflets.
 The SAHPRA repository does not hold every registered medicine. The registered products database
 (https://medapps.sahpra.org.za:6006/) confirms registrations but has no leaflets.
 
 ## Next, in order
-1. A person checks the three entries; try more real leaflets (five wanted) and fix detection.
+1. Try more real leaflets (five wanted) and fix detection; a person checks each before release.
 2. Done: stale link check (`npm run check`). Run it before each release.
 3. No terms of use found for the repository (Dec 2026). Ask SAHPRA in writing before any bulk
    collection; fetch slowly, and only what is needed. Its homepage carried a hidden spam link.

@@ -11,7 +11,7 @@
       "approved": "30 January 2024",
       "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/03/Current-approved-PIL_Panado-Paed-Syr_30Jan2024.pdf",
       "sha256": "721bbdd7d2e12f32042b44516d443becacb917468016cd7a70a95e8220fbf4cc",
-      "checked": false,
+      "checked": true,
       "headings": [
         {
           "title": "1. What Panado Paediatric Syrup is and what it is used for",
@@ -50,7 +50,7 @@
       "approved": "1 December 2021",
       "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2022/01/pil.pdf",
       "sha256": "19e3d5157cc11054409f3c551cc8295f7e02fd9f4040b8704346413cb886594b",
-      "checked": false,
+      "checked": true,
       "headings": [
         {
           "title": "1. What XEFO® RAPID is and what it is used for",
@@ -89,7 +89,7 @@
       "approved": "28 November 2023",
       "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2024/01/Imodium-2-mg_Final-Approved-PIL-_28-Nov-2023.pdf",
       "sha256": "aff9f014dfca25035472a5c7320f2cc1bf56807a86003047976cb08b805d173a",
-      "checked": false,
+      "checked": true,
       "headings": [
         {
           "title": "1. What IMODIUM® 2 mg is and what it is used for",

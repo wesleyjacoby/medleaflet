@@ -250,7 +250,7 @@
       "approved": "17 September 2021",
       "pdf": "https://medsinfoportal.sahpra.org.za/pil/388535702c514e10bfbcf1f497fb4c22.pdf",
       "sha256": "53936720f76f605481d92ced7b5e2891eeef22cddd3f16294633bb4d1c4b8e8c",
-      "checked": false,
+      "checked": true,
       "headings": []
     },
     {
@@ -1010,7 +1010,7 @@
       "approved": "3 March 2016",
       "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/02/132-pil-approved-bactro-top-gds13-20160303.pdf",
       "sha256": "bb3af3b9f2f4f1145aaedb48331f53bebb21cefd908652b828c436ffa024b690",
-      "checked": false,
+      "checked": true,
       "headings": []
     },
     {
@@ -1063,7 +1063,7 @@
       "approved": "31 October 2018",
       "pdf": "https://www.sahpra.org.za/wp-content/uploads/2021/02/Clarityne-Tablet-Syrup-PIL_Bayer_MCC-Format31-October-2018.pdf",
       "sha256": "7e6e0dfdfabedac817b9b895fd02245a30eb8adc4e4286ea8638ccd40ecb3cf9",
-      "checked": false,
+      "checked": true,
       "headings": []
     },
     {
@@ -1077,7 +1077,7 @@
       "approved": null,
       "pdf": "https://www.sahpra.org.za/wp-content/uploads/2020/02/Canesten-Topical-Cream_PIL_Bayer_MCC-format-01-April-1995.pdf",
       "sha256": "38d8a98439ee49b7a915c0c48f8763dcf8e02cfde77d44c3d98975b7eb1b4762",
-      "checked": false,
+      "checked": true,
       "headings": []
     },
     {
@@ -1208,7 +1208,7 @@
       "approved": "3 September 2025",
       "pdf": "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2026/02/PIL-Nurofen-for-Children-Orange-17Nov2025.pdf",
       "sha256": "d0c4ef6d16cf181ed18ef496c3a5945668fc3f71fe16bca7eb59cb64d0b3d4ed",
-      "checked": false,
+      "checked": true,
       "headings": [],
       "replaces": [
         "https://pi-pil-repository.sahpra.org.za/wp-content/uploads/2022/02/PIL-nfc-sugarfree.pdf"

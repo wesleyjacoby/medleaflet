@@ -116,6 +116,142 @@
           "page": 8
         }
       ]
+    },
+    {
+      "id": "synaleve-capsules-200-mg-8-mg-400-mg-capsules",
+      "brand": "Synaleve Capsules",
+      "ingredients": [
+        "meprobamate",
+        "codeine phosphate",
+        "paracetamol"
+      ],
+      "strength": "200 mg/8 mg/400 mg",
+      "form": "Capsules",
+      "approved": "10 October 2025",
+      "pdf": "https://medsinfoportal.sahpra.org.za/pil/e52490f7fae14180da0a33583f5aa229.pdf",
+      "sha256": "0e1c7a4b016c208bf6a2c01db28954ba1ac2076a31ff2df2f294268f2619dd62",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What SYNALEVE CAPSULES is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take SYNALEVE CAPSULES",
+          "page": 2
+        },
+        {
+          "title": "3. How to take SYNALEVE CAPSULES",
+          "page": 7
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 8
+        },
+        {
+          "title": "5. How to store SYNALEVE CAPSULES",
+          "page": 11
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "neoloridin-5-5-mg-tablet",
+      "brand": "Neoloridin 5",
+      "ingredients": [
+        "desloratadine"
+      ],
+      "strength": "5 mg",
+      "form": "Tablet",
+      "approved": null,
+      "pdf": "https://medsinfoportal.sahpra.org.za/pil/d95e4805a6771ff322da56ed1baa02bf.pdf",
+      "sha256": "b380b7bc7fcbbb9407d62f822bb03bb9b271bfbc7584d9b4bf1c4a0696733bc9",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What NEOLORIDIN is and what it is used for",
+          "page": 2
+        },
+        {
+          "title": "2. What you need to know before you take NEOLORIDIN",
+          "page": 2
+        },
+        {
+          "title": "3. How to take NEOLORIDIN",
+          "page": 4
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 5
+        },
+        {
+          "title": "5. How to store NEOLORIDIN",
+          "page": 7
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "gen-payne-capsules-10-mg-200-mg-250-mg-capsules",
+      "brand": "Gen-Payne Capsules",
+      "ingredients": [
+        "codeine phosphate",
+        "ibuprofen",
+        "paracetamol"
+      ],
+      "strength": "10 mg/200 mg/250 mg",
+      "form": "Capsules",
+      "approved": "30 January 2026",
+      "pdf": "https://medsinfoportal.sahpra.org.za/pil/491f243c51b5dce545cba758dbda6ec5.pdf",
+      "sha256": "c0fd25020910ce6f447d9ed1b322ff2669266be9571752124b1ebe946a6a80f6",
+      "checked": false,
+      "headings": [
+        {
+          "title": "1. What GEN-PAYNE CAPSULES is and what it is used for",
+          "page": 1
+        },
+        {
+          "title": "2. What you need to know before you take GEN-PAYNE CAPSULES",
+          "page": 2
+        },
+        {
+          "title": "3. How to take GEN-PAYNE CAPSULES",
+          "page": 9
+        },
+        {
+          "title": "4. Possible side effects",
+          "page": 10
+        },
+        {
+          "title": "5. How to store GEN-PAYNE CAPSULES",
+          "page": 13
+        },
+        {
+          "title": "6. Contents of the pack and other information",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "panado-plus-200-mg-250-mg-capsules",
+      "brand": "Panado Plus",
+      "ingredients": [
+        "ibuprofen",
+        "paracetamol"
+      ],
+      "strength": "200 mg/250 mg",
+      "form": "Capsules",
+      "approved": "17 September 2021",
+      "pdf": "https://medsinfoportal.sahpra.org.za/pil/388535702c514e10bfbcf1f497fb4c22.pdf",
+      "sha256": "53936720f76f605481d92ced7b5e2891eeef22cddd3f16294633bb4d1c4b8e8c",
+      "checked": false,
+      "headings": []
     }
   ]
 }

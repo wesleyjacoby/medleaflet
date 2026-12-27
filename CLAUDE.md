@@ -4,7 +4,8 @@ Public PWA: search a medicine sold in South Africa and open its patient leaflet.
 Domain considered: medleaflet.co.za. Hosting: GitHub Pages.
 
 ## Decisions already made
-- Link to the PDF on the SAHPRA repository. Never republish leaflet text or host copies of PDFs.
+- Link to the PDF on the SAHPRA repository, or for a few products it lacks, on SAHPRA MedsInfo
+  (never bulk-copy MedsInfo: its disclaimer is a condition of use). Never republish leaflet text or host copies of PDFs.
   (Company copyright in package inserts is likely: Biotech v Beecham, SCA 2002. Not legal advice.)
 - Table of contents per leaflet; each heading opens the PDF at `#page=N`.
   Page numbers are always visible because some viewers (seen on an iPad in testing) ignore `#page`.

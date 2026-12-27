@@ -1,21 +1,22 @@
 // Adds one leaflet to data/leaflets.json. Stores headings and page numbers only.
 // npm run add -- --url <pdf> --brand "X" --strength "Y" --form Syrup --ingredients "a,b" --approved "30 January 2024"
+// Use --approved none only when the leaflet prints no approval or revision date.
 // --dry-run shows the result without saving. --replace overwrites an existing entry and unchecks it.
 import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
+import { isLeafletAddress } from './check-links.mjs';
 
-const HOST = 'pi-pil-repository.sahpra.org.za';
 const opt = { type: 'string' };
 const { values: a } = parseArgs({ options: { url: opt, file: opt, brand: opt, strength: opt, form: opt, ingredients: opt, approved: opt,
   'dry-run': { type: 'boolean' }, replace: { type: 'boolean' } } });
 for (const k of ['url', 'brand', 'strength', 'form']) if (!a[k]) throw new Error(`Missing --${k}`);
 const url = new URL(a.url);
-if (url.protocol !== 'https:' || url.hostname !== HOST) throw new Error(`Only https://${HOST} links are allowed`);
+if (!isLeafletAddress(url.href)) throw new Error('Only SAHPRA patient leaflet links are allowed');
 const DATE = /^([1-9]|[12]\d|3[01]) (January|February|March|April|May|June|July|August|September|October|November|December) (19|20)\d\d$/;
 if (!a.approved && !a['dry-run']) throw new Error('Missing --approved (the approval date printed on the leaflet)');
-if (a.approved && !DATE.test(a.approved)) throw new Error('Write --approved like "30 January 2024"');
+if (a.approved && a.approved !== 'none' && !DATE.test(a.approved)) throw new Error('Write --approved like "30 January 2024"');
 
 const id = [a.brand, a.strength, a.form].join(' ').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const path = new URL('../data/leaflets.json', import.meta.url);
@@ -62,7 +63,9 @@ for (let page = 1; page <= pdf.numPages; page++) {
 }
 let headings = [1, 2, 3, 4, 5, 6].map((n) => found.get(n)).filter(Boolean);
 const inOrder = headings.every((h, i) => i === 0 || h.page >= headings[i - 1].page);
-if (headings.length !== 6 || !inOrder) {
+// Every section on page 1 of a longer leaflet means only the contents list was read.
+const onlyContents = pdf.numPages > 1 && headings.every((h) => h.page === 1);
+if (headings.length !== 6 || !inOrder || onlyContents) {
   console.warn('Headings look unreliable, so none were saved. The app will show "Open leaflet" only.');
   headings = [];
 }
@@ -70,7 +73,7 @@ if (headings.length !== 6 || !inOrder) {
 const entry = {
   id, brand: a.brand,
   ingredients: (a.ingredients ?? '').split(',').map((s) => s.trim()).filter(Boolean),
-  strength: a.strength, form: a.form, approved: a.approved ?? null,
+  strength: a.strength, form: a.form, approved: a.approved && a.approved !== 'none' ? a.approved : null,
   pdf: url.href, sha256, checked: false, headings,
 };
 console.log(entry);

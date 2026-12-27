@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import test from 'node:test';
-import { checkFile, compareWithList, isoDate } from '../scripts/check-links.mjs';
+import { checkFile, compareWithList, isLeafletAddress, isoDate } from '../scripts/check-links.mjs';
 
 const base = 'https://pi-pil-repository.sahpra.org.za/';
 const row = (name, form, strength, date, file) => ({
@@ -49,4 +49,10 @@ test('detects missing, replaced and changed files', async () => {
   assert.match((await checkFile({ ...entry, sha256 }, get('', 404)))[0], /404/);
   assert.match((await checkFile({ ...entry, sha256 }, get('<html>')))[0], /no longer returns a PDF/);
   assert.match((await checkFile({ ...entry, sha256 }, get(`${body}!`)))[0], /changed/);
+});
+
+test('accepts only patient leaflet addresses on MedsInfo', () => {
+  assert.ok(isLeafletAddress('https://medsinfoportal.sahpra.org.za/pil/a.pdf'));
+  assert.ok(!isLeafletAddress('https://medsinfoportal.sahpra.org.za/pi/a.pdf'));
+  assert.ok(!isLeafletAddress('https://example.com/pil/a.pdf'));
 });

@@ -5,6 +5,12 @@ import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
 const HOST = 'pi-pil-repository.sahpra.org.za';
+// MedsInfo, SAHPRA's other site. Only its patient leaflet folder (/pil/), never /pi/.
+const MEDSINFO = 'medsinfoportal.sahpra.org.za';
+export const isLeafletAddress = (link) => {
+  const url = new URL(link);
+  return url.protocol === 'https:' && (url.hostname === HOST || (url.hostname === MEDSINFO && url.pathname.startsWith('/pil/')));
+};
 const HEADERS = { 'user-agent': 'medleaflet-check' };
 const pause = () => new Promise((r) => setTimeout(r, 3000));
 
@@ -24,6 +30,7 @@ export function isoDate(text = '') {
 
 /** Compares one entry with the repository's list (rows of ninja_column_1..8). */
 export function compareWithList(entry, rows) {
+  if (new URL(entry.pdf).hostname === MEDSINFO) return []; // Not part of the repository's list.
   const own = rows.filter((r) => link(r) === entry.pdf);
   if (!own.length) return ['The repository list no longer has this link.'];
   const approved = isoDate(entry.approved ?? '');
@@ -43,10 +50,10 @@ export function compareWithList(entry, rows) {
 
 /** Checks that the link still serves the same PDF that was read. */
 export async function checkFile(entry, get = fetch) {
-  if (new URL(entry.pdf).hostname !== HOST) return [`Link is not on ${HOST}.`];
+  if (!isLeafletAddress(entry.pdf)) return ['Link is not a SAHPRA patient leaflet address.'];
   const res = await get(entry.pdf, { headers: HEADERS });
   if (!res.ok) return [`Link returns ${res.status}.`];
-  if (res.url && new URL(res.url).hostname !== HOST) return [`Link now redirects to ${res.url}`];
+  if (res.url && !isLeafletAddress(res.url)) return [`Link now redirects to ${res.url}`];
   const bytes = new Uint8Array(await res.arrayBuffer());
   if (String.fromCharCode(...bytes.slice(0, 5)) !== '%PDF-') return ['Link no longer returns a PDF.'];
   if (!entry.sha256) return ['No fingerprint stored, so a changed file cannot be detected.'];
